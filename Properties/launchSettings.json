@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TraxionTest": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "OPENWEATHER_APIKEY": "b98fa3c329f0c06cf85fd8ec5cf0bab7"
+      }
+    }
+  }
+}
